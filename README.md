@@ -76,6 +76,4 @@ Nu este nevoie de `npm install` sau build step — totul e încărcat direct în
 
 Aplicația este un instrument de **asistare a calculului**, nu un substitut pentru verificarea inginerească — recomandăm compararea rezultatelor cu valorile orientative din tabelele cărții (de ex. Tabelul 3.34 — calități dinamice, Tabelul 3.41 — decelerație și spațiu de frânare) înainte de a preda proiectul.
 
-## Licență
 
-Acest cod este oferit ca instrument educațional auxiliar. Formulele și tabelele de referință aparțin îndrumarului original "Dinamica Autovehiculelor" (Prof.univ.dr.ing. Manea Adriana-Teodora, Universitatea "Ovidius" Constanța).
